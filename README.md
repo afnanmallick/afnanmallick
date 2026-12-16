@@ -1,7 +1,7 @@
 <h1 align="center">Heyy 👋, I'm Md Afnan Rumi</h1>
 
 <h3 align="center">
-  📊 Aspiring Data Analyst | Turning Raw Data into Meaningful Insights 🚀
+  📊 Aspiring Data Analyst | Transforming Raw Data into Meaningful Insights & Smarter Business Decisions 🚀
 </h3>
 
 <p align="center">
@@ -23,11 +23,11 @@
 
 - 🌱 Currently learning **Advanced SQL, Python, Power BI (DAX & Data Modeling) and Statistical Analysis**
 - 📊 Interested in **Data Analytics, Data Visualization and Business Intelligence**
-- 🔍 Skilled in **Data Cleaning, Data Analysis and Dashboard Development**
+- 🔍 Skilled in **Ms Excel, SQL, Power BI, Python, Data Cleaning, Data Analysis and Dashboard Development**
 - 👯 Looking to collaborate on **Data Analytics, SQL & Power BI Projects**
 - 💬 Ask me about **Excel, SQL, Python, Power BI and Data Visualization**
 - 📫 Reach me at **afnanmallick1@gmail.com**
-- ⚡ Fun fact: I don't just see rows and columns; I see stories, patterns and opportunities hidden in data!
+- ⚡ Fun fact: I don't just see rows and columns... I see stories, patterns and opportunities hidden in data!
 
 ---
 
