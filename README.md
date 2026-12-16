@@ -1,4 +1,3 @@
-```html
 <h1 align="center">Heyy 👋, I'm Md Afnan Rumi</h1>
 <h3 align="center">📊 Aspiring Data Analyst | Transforming Raw Data into Meaningful Insights & Smarter Business Decisions 🚀</h3>
 
@@ -99,4 +98,3 @@
 <p>
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=afnanmallick&" alt="afnanmallick" />
 </p>
-```
