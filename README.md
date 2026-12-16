@@ -1,4 +1,3 @@
-```html
 <h1 align="center">Heyy 👋, I'm Md Afnan Rumi</h1>
 
 <h3 align="center">
